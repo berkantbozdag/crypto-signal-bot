@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-11-28 18:56 UTC**
+Son tarama: **2026-11-29 00:34 UTC**
 
 
 Volume spike kriteri:
@@ -10,6 +10,9 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol   | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:---------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| KITEUSDT | 1.92M        | LOW        | 102.48K          | 43.45K           |           2.36 |           1.6048 | 2026-11-28 17:59 UTC |
+| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| ESPUSDT   | 1.34M        | LOW        | 900.94K          | 3.12K            |         288.75 |           1.1356 | 2026-11-28 23:59 UTC |
+| 币安人生USDT  | 1.80M        | LOW        | 120.50K          | 25.58K           |           4.71 |           3.0732 | 2026-11-28 23:59 UTC |
+| UUSDT     | 49.09M       | OK         | 1.88M            | 700.46K          |           2.69 |           1      | 2026-11-28 23:59 UTC |
+| SPCXBUSDT | 1.08M        | LOW        | 57.06K           | 25.50K           |           2.24 |           0.7879 | 2026-11-28 23:59 UTC |
