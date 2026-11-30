@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-11-29 17:48 UTC**
+Son tarama: **2026-11-30 00:05 UTC**
 
 
 Volume spike kriteri:
@@ -10,17 +10,15 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol     | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:-----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| RWUSDUSDT  | 10.17M       | OK         | 1.11M            | 108.56K          |          10.22 |           0.9998 | 2026-11-29 16:59 UTC |
-| AEROUSDT   | 1.19M        | LOW        | 54.31K           | 6.39K            |           8.5  |           0.7991 | 2026-11-29 16:59 UTC |
-| SKHYBUSDT  | 3.19M        | LOW        | 281.57K          | 33.20K           |           8.48 |           0.7357 | 2026-11-29 16:59 UTC |
-| TQQQBUSDT  | 614.61K      | LOW        | 61.31K           | 8.39K            |           7.31 |           0.7025 | 2026-11-29 16:59 UTC |
-| MSTRBUSDT  | 5.61M        | LOW        | 377.93K          | 89.21K           |           4.24 |           0.7674 | 2026-11-29 16:59 UTC |
-| MUBUSDT    | 4.28M        | LOW        | 89.44K           | 21.33K           |           4.19 |           0.6713 | 2026-11-29 16:59 UTC |
-| SOXSBUSDT  | 2.67M        | LOW        | 419.71K          | 104.05K          |           4.03 |           0.8319 | 2026-11-29 16:59 UTC |
-| GOOGLBUSDT | 1.52M        | LOW        | 142.45K          | 39.53K           |           3.6  |           0.765  | 2026-11-29 16:59 UTC |
-| GRAMUSDT   | 4.47M        | LOW        | 200.71K          | 81.28K           |           2.47 |           0.549  | 2026-11-29 16:59 UTC |
-| HYPEUSDT   | 23.50M       | OK         | 1.24M            | 539.33K          |           2.3  |           0.7119 | 2026-11-29 16:59 UTC |
-| UUSDT      | 21.68M       | OK         | 1.10M            | 500.48K          |           2.2  |           1.0001 | 2026-11-29 16:59 UTC |
-| DRAMBUSDT  | 740.07K      | LOW        | 53.38K           | 25.84K           |           2.07 |           0.5994 | 2026-11-29 16:59 UTC |
+| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| XAUTUSDT  | 7.70M        | OK         | 2.65M            | 167.17K          |          15.87 |           0.8201 | 2026-11-29 23:59 UTC |
+| AMDBUSDT  | 271.55K      | LOW        | 83.59K           | 8.95K            |           9.34 |           0.8113 | 2026-11-29 23:59 UTC |
+| TSLABUSDT | 705.94K      | LOW        | 54.67K           | 8.21K            |           6.66 |           0.9949 | 2026-11-29 23:59 UTC |
+| AVGOBUSDT | 191.49K      | LOW        | 58.04K           | 10.08K           |           5.76 |           0.8152 | 2026-11-29 23:59 UTC |
+| MUBUSDT   | 5.82M        | LOW        | 427.00K          | 89.44K           |           4.77 |           0.6703 | 2026-11-29 23:59 UTC |
+| BMNRBUSDT | 489.37K      | LOW        | 75.11K           | 17.23K           |           4.36 |           0.738  | 2026-11-29 23:59 UTC |
+| NVDABUSDT | 7.08M        | OK         | 562.53K          | 143.97K          |           3.91 |           0.7352 | 2026-11-29 23:59 UTC |
+| SPCXBUSDT | 2.57M        | LOW        | 84.91K           | 24.67K           |           3.44 |           0.7923 | 2026-11-29 23:59 UTC |
+| OPGUSDT   | 1.74M        | LOW        | 85.47K           | 38.29K           |           2.23 |           0.7504 | 2026-11-29 23:59 UTC |
+| HYPEUSDT  | 28.77M       | OK         | 2.56M            | 1.24M            |           2.06 |           0.711  | 2026-11-29 23:59 UTC |
