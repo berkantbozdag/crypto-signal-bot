@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-12-17 21:13 UTC**
+Son tarama: **2026-12-18 01:29 UTC**
 
 
 Volume spike kriteri:
@@ -10,8 +10,11 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol   | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:---------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| SKYUSDT  | 2.45M        | LOW        | 1.26M            | 34.58K           |          36.46 |           0.6428 | 2026-12-17 20:59 UTC |
-| AEROUSDT | 4.39M        | LOW        | 1.11M            | 117.98K          |           9.41 |           0.7655 | 2026-12-17 20:59 UTC |
-| SPYBUSDT | 1.75M        | LOW        | 213.69K          | 84.26K           |           2.54 |           0.9565 | 2026-12-17 20:59 UTC |
+| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| WDCBUSDT  | 325.38K      | LOW        | 94.91K           | 8.29K            |          11.44 |           0.6276 | 2026-12-18 00:59 UTC |
+| ZAMAUSDT  | 2.12M        | LOW        | 58.50K           | 14.93K           |           3.92 |           1.1507 | 2026-12-18 00:59 UTC |
+| SKHYBUSDT | 3.53M        | LOW        | 324.80K          | 127.14K          |           2.55 |           0.7735 | 2026-12-18 00:59 UTC |
+| TQQQBUSDT | 4.18M        | LOW        | 180.52K          | 81.85K           |           2.21 |           0.7013 | 2026-12-18 00:59 UTC |
+| ESPUSDT   | 659.46K      | LOW        | 59.35K           | 27.80K           |           2.13 |           1.3216 | 2026-12-18 00:59 UTC |
+| UUSDT     | 44.37M       | OK         | 5.96M            | 2.96M            |           2.01 |           1.0013 | 2026-12-18 00:59 UTC |
