@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-12-19 15:54 UTC**
+Son tarama: **2026-12-19 19:49 UTC**
 
 
 Volume spike kriteri:
@@ -12,6 +12,6 @@ Volume spike kriteri:
 
 | symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
 |:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| BFUSDUSDT | 5.12M        | LOW        | 550.97K          | 3.62K            |         152.26 |           0.9995 | 2026-12-19 14:59 UTC |
-| RWUSDUSDT | 11.90M       | OK         | 1.30M            | 241.84K          |           5.37 |           1.0001 | 2026-12-19 14:59 UTC |
-| AEROUSDT  | 2.70M        | LOW        | 237.64K          | 78.37K           |           3.03 |           0.847  | 2026-12-19 14:59 UTC |
+| SKYUSDT   | 3.62M        | LOW        | 500.05K          | 101.70K          |           4.92 |           0.6417 | 2026-12-19 18:59 UTC |
+| MSTRBUSDT | 4.10M        | LOW        | 80.98K           | 31.32K           |           2.59 |           0.5809 | 2026-12-19 18:59 UTC |
+| SOXSBUSDT | 2.78M        | LOW        | 98.01K           | 38.57K           |           2.54 |           0.5251 | 2026-12-19 18:59 UTC |
