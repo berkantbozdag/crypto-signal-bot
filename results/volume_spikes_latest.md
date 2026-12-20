@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-12-19 23:01 UTC**
+Son tarama: **2026-12-20 01:53 UTC**
 
 
 Volume spike kriteri:
@@ -12,6 +12,6 @@ Volume spike kriteri:
 
 | symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
 |:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| HYPEUSDT  | 38.40M       | OK         | 1.04M            | 295.16K          |           3.51 |           0.7179 | 2026-12-19 22:59 UTC |
-| XAUTUSDT  | 3.13M        | LOW        | 114.00K          | 47.92K           |           2.38 |           0.8116 | 2026-12-19 21:59 UTC |
-| NIGHTUSDT | 3.27M        | LOW        | 139.01K          | 62.65K           |           2.22 |           0.7884 | 2026-12-19 21:59 UTC |
+| BFUSDUSDT | 2.41M        | LOW        | 390.62K          | 3.20K            |         121.89 |           0.9996 | 2026-12-20 00:59 UTC |
+| 币安人生USDT  | 2.72M        | LOW        | 82.82K           | 38.18K           |           2.17 |           3.51   | 2026-12-20 00:59 UTC |
+| MSTRBUSDT | 2.06M        | LOW        | 67.32K           | 33.09K           |           2.03 |           0.5794 | 2026-12-20 00:59 UTC |
