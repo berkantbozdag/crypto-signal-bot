@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-12-26 03:00 UTC**
+Son tarama: **2026-12-26 09:49 UTC**
 
 
 Volume spike kriteri:
@@ -10,6 +10,7 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol    | volume_24h   | priority   | last_1h_volume   |   prev_1h_volume |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:----------|:-------------|:-----------|:-----------------|-----------------:|---------------:|-----------------:|:---------------------|
-| CRWVBUSDT | 72.49K       | LOW        | 56.73K           |              346 |          164.1 |           0.7085 | 2026-12-26 01:59 UTC |
+| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| SOXSBUSDT | 848.31K      | LOW        | 54.11K           | 5.92K            |           9.14 |           0.5987 | 2026-12-26 08:59 UTC |
+| UUSDT     | 21.54M       | OK         | 1.06M            | 505.57K          |           2.1  |           1.0006 | 2026-12-26 08:59 UTC |
