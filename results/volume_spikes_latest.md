@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-12-29 08:15 UTC**
+Son tarama: **2026-12-29 17:11 UTC**
 
 
 Volume spike kriteri:
@@ -10,13 +10,19 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| RWUSDUSDT | 6.95M        | LOW        | 427.89K          | 26.72K           |          16.01 |           0.9995 | 2026-12-29 07:59 UTC |
-| BMNRBUSDT | 991.06K      | LOW        | 54.03K           | 6.92K            |           7.81 |           0.7056 | 2026-12-29 07:59 UTC |
-| SPCXBUSDT | 5.16M        | LOW        | 89.55K           | 14.05K           |           6.37 |           0.9241 | 2026-12-29 07:59 UTC |
-| XAUTUSDT  | 7.82M        | OK         | 578.34K          | 166.43K          |           3.47 |           0.8025 | 2026-12-29 07:59 UTC |
-| NVDABUSDT | 20.78M       | OK         | 1.21M            | 517.82K          |           2.34 |           0.6916 | 2026-12-29 07:59 UTC |
-| ZAMAUSDT  | 646.62K      | LOW        | 58.76K           | 25.99K           |           2.26 |           1.0354 | 2026-12-29 07:59 UTC |
-| SOXSBUSDT | 7.93M        | OK         | 678.14K          | 303.89K          |           2.23 |           0.5678 | 2026-12-29 07:59 UTC |
-| CRCLBUSDT | 4.43M        | LOW        | 113.54K          | 52.97K           |           2.14 |           0.5768 | 2026-12-29 07:59 UTC |
+| symbol     | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:-----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| QNTBUSDT   | 552.50K      | LOW        | 91.61K           | 698              |         131.28 |           1.008  | 2026-12-29 16:59 UTC |
+| KGSTUSDT   | 264.95K      | LOW        | 50.71K           | 582              |          87.08 |           0.9864 | 2026-12-29 16:59 UTC |
+| DRAMBUSDT  | 606.75K      | LOW        | 164.60K          | 11.52K           |          14.29 |           0.5998 | 2026-12-29 16:59 UTC |
+| SPCXBUSDT  | 4.76M        | LOW        | 815.18K          | 89.55K           |           9.1  |           0.9422 | 2026-12-29 16:59 UTC |
+| SKHYBUSDT  | 2.12M        | LOW        | 435.34K          | 83.30K           |           5.23 |           0.6943 | 2026-12-29 16:59 UTC |
+| BMNRBUSDT  | 1.13M        | LOW        | 244.78K          | 54.03K           |           4.53 |           0.6902 | 2026-12-29 16:59 UTC |
+| NIGHTUSDT  | 1.26M        | LOW        | 82.86K           | 22.85K           |           3.63 |           0.8192 | 2026-12-29 16:59 UTC |
+| BNCBUSDT   | 1.15M        | LOW        | 79.63K           | 26.91K           |           2.96 |           0.5148 | 2026-12-29 16:59 UTC |
+| ZAMAUSDT   | 1.28M        | LOW        | 163.22K          | 58.76K           |           2.78 |           1.0417 | 2026-12-29 16:59 UTC |
+| CRCLBUSDT  | 3.97M        | LOW        | 293.64K          | 113.54K          |           2.59 |           0.5662 | 2026-12-29 16:59 UTC |
+| SNXXBUSDT  | 1.82M        | LOW        | 125.92K          | 48.88K           |           2.58 |           0.8081 | 2026-12-29 16:59 UTC |
+| MSTRBUSDT  | 5.15M        | LOW        | 267.05K          | 105.86K          |           2.52 |           0.585  | 2026-12-29 16:59 UTC |
+| KITEUSDT   | 1.03M        | LOW        | 57.11K           | 25.22K           |           2.26 |           0.7304 | 2026-12-29 16:59 UTC |
+| GOOGLBUSDT | 3.07M        | LOW        | 163.63K          | 81.30K           |           2.01 |           0.7822 | 2026-12-29 16:59 UTC |
