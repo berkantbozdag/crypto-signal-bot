@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2026-12-30 14:10 UTC**
+Son tarama: **2026-12-30 20:49 UTC**
 
 
 Volume spike kriteri:
@@ -10,8 +10,11 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol     | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:-----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| BFUSDUSDT  | 995.28K      | LOW        | 132.53K          | 110              |        1205.41 |           0.9995 | 2026-12-30 13:59 UTC |
-| SHAZBUSDT  | 612.74K      | LOW        | 131.21K          | 4.63K            |          28.31 |           0.6121 | 2026-12-30 13:59 UTC |
-| MORPHOUSDT | 870.48K      | LOW        | 57.19K           | 24.95K           |           2.29 |           0.7926 | 2026-12-30 13:59 UTC |
+| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| PLTRBUSDT | 218.99K      | LOW        | 91.95K           | 7.28K            |          12.63 |           1.6362 | 2026-12-30 19:59 UTC |
+| COINBUSDT | 554.60K      | LOW        | 54.44K           | 5.55K            |           9.81 |           0.5522 | 2026-12-30 19:59 UTC |
+| BMNRBUSDT | 969.98K      | LOW        | 58.55K           | 6.26K            |           9.35 |           0.6706 | 2026-12-30 19:59 UTC |
+| NVDABUSDT | 24.47M       | OK         | 1.94M            | 536.23K          |           3.61 |           0.6624 | 2026-12-30 19:59 UTC |
+| SOXSBUSDT | 4.98M        | LOW        | 438.89K          | 128.18K          |           3.42 |           0.6337 | 2026-12-30 19:59 UTC |
+| SPCXBUSDT | 7.14M        | OK         | 201.09K          | 80.50K           |           2.5  |           0.8934 | 2026-12-30 19:59 UTC |
