@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2027-01-02 03:23 UTC**
+Son tarama: **2027-01-02 11:24 UTC**
 
 
 Volume spike kriteri:
@@ -10,8 +10,9 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol     | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:-----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| BFUSDUSDT  | 779.16K      | LOW        | 105.22K          | 412              |         255.5  |           0.9996 | 2027-01-02 02:59 UTC |
-| MORPHOUSDT | 971.37K      | LOW        | 209.15K          | 80.69K           |           2.59 |           0.7247 | 2027-01-02 02:59 UTC |
-| TSLABUSDT  | 916.00K      | LOW        | 53.45K           | 23.83K           |           2.24 |           0.9591 | 2027-01-02 02:59 UTC |
+| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| RWUSDUSDT | 14.79M       | OK         | 1.60M            | 12.63K           |         126.66 |           0.9991 | 2027-01-02 10:59 UTC |
+| BMNRBUSDT | 856.31K      | LOW        | 101.50K          | 1.90K            |          53.36 |           0.6424 | 2027-01-02 10:59 UTC |
+| ALLOUSDT  | 659.03K      | LOW        | 156.42K          | 8.79K            |          17.8  |           0.6712 | 2027-01-02 10:59 UTC |
+| BFUSDUSDT | 10.25M       | OK         | 568.56K          | 105.22K          |           5.4  |           0.9993 | 2027-01-02 10:59 UTC |
