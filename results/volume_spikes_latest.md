@@ -1,6 +1,6 @@
 # Volume Spike Scan
 
-Son tarama: **2027-01-01 22:12 UTC**
+Son tarama: **2027-01-02 03:23 UTC**
 
 
 Volume spike kriteri:
@@ -10,8 +10,8 @@ Volume spike kriteri:
 - Sadece ATH-body filtresinden geçen coinlerde aranır.
 
 
-| symbol    | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
-|:----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
-| MUBUSDT   | 785.85K      | LOW        | 125.65K          | 42.27K           |           2.97 |           0.678  | 2027-01-01 21:59 UTC |
-| XAUTUSDT  | 1.83M        | LOW        | 341.47K          | 118.53K          |           2.88 |           0.7938 | 2027-01-01 21:59 UTC |
-| SNXXBUSDT | 350.88K      | LOW        | 116.46K          | 41.40K           |           2.81 |           0.7497 | 2027-01-01 21:59 UTC |
+| symbol     | volume_24h   | priority   | last_1h_volume   | prev_1h_volume   |   volume_ratio |   ath_body_ratio | last_1h_close        |
+|:-----------|:-------------|:-----------|:-----------------|:-----------------|---------------:|-----------------:|:---------------------|
+| BFUSDUSDT  | 779.16K      | LOW        | 105.22K          | 412              |         255.5  |           0.9996 | 2027-01-02 02:59 UTC |
+| MORPHOUSDT | 971.37K      | LOW        | 209.15K          | 80.69K           |           2.59 |           0.7247 | 2027-01-02 02:59 UTC |
+| TSLABUSDT  | 916.00K      | LOW        | 53.45K           | 23.83K           |           2.24 |           0.9591 | 2027-01-02 02:59 UTC |
